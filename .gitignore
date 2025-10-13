@@ -11,8 +11,6 @@ build/
 out/
 
 # Environment variables
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -31,7 +29,6 @@ pids
 Thumbs.db
 
 # IDE files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -44,3 +41,4 @@ coverage/
 tmp/
 temp/
 .cache/
+config.bat
